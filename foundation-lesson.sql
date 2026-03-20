@@ -49,7 +49,9 @@ SELECT
 	, ps.Ward
 	, ps.Tariff
 FROM
-	PatientStay ps;
+	PatientStay ps
+
+	where ps.Hospital in ('Oxleas','Kingston')
 
 /*
 some alternative WHERE clauses.  Try these out
